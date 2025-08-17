@@ -551,11 +551,7 @@ def main(csv_file='report_3.xlsx'):
     except FileNotFoundError:
         print(f"❌ Error: Could not find file '{csv_file}'")
         print("Please update the csv_file path in the main() function.")
-        
-        # For demo purposes, create sample data
-        print("\n📝 Creating sample data for demonstration...")
-        create_sample_data()
-        
+
     except Exception as e:
         print(f"❌ Error: {str(e)}")
         import traceback
@@ -563,4 +559,4 @@ def main(csv_file='report_3.xlsx'):
 
 
 if __name__ == "__main__":
-    main('Data\\Device_DailyReport_Solar Home_2025-08-16-2025-08-16_sw.xlsx')
+    main()
